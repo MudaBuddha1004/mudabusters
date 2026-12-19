@@ -62,4 +62,5 @@
   render();
   if (comp.componentDidMount) comp.componentDidMount();
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+  try { const c = document.querySelector('.btab[aria-current]'); if (c) { const w = c.parentElement; w.scrollLeft = c.offsetLeft - w.offsetLeft - 24; } } catch (e) {}
 })();
