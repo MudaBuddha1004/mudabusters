@@ -32,7 +32,7 @@ a{color:var(--c-sky)}a:hover{color:var(--c-gold)}
 input{background:var(--c-snow);color:var(--c-ink)}input:focus{outline:3px solid var(--c-amber);outline-offset:2px}
 button:focus-visible,a:focus-visible{outline:3px solid var(--c-amber);outline-offset:2px}
 body,h1,h2,h3,button,input{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif}
-h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--c-green) 97%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-slate)}.mb-in{max-width:1200px;margin:0 auto;padding:8px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:6px}.mb-word{color:var(--c-snow)!important;text-decoration:none;font-weight:800;font-size:23px;letter-spacing:-0.04em;line-height:1.2}.mb-word b{color:var(--c-gold);font-weight:800}.mb-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.mb-pill{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--c-ink)!important;border:2px solid transparent}.mb-pill:hover{filter:brightness(1.08)}.mb-pill[aria-current=page]{border-color:var(--c-snow);box-shadow:0 0 0 2px var(--c-ink) inset}.mb-ghost{background:transparent;color:var(--c-snow)!important;border-color:var(--c-fog)}h2{line-height:1.15}@media (max-width:600px){h2{font-size:clamp(26px,7.5vw,32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}.mb-in{gap:4px;padding:6px 0 8px}.mb-word{font-size:21px}.mb-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:center;max-width:100%;box-sizing:border-box;padding:2px 12px;scrollbar-width:none}.mb-nav::-webkit-scrollbar{display:none}.mb-pill{flex:0 0 auto}.fab{width:46px!important;height:46px!important}}@media (max-width:360px){.mb-pill{padding:0 9px;font-size:13px}}
+h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--c-green) 97%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-slate)}.mb-in{max-width:1200px;margin:0 auto;padding:8px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:6px}.mb-word{color:var(--c-snow)!important;text-decoration:none;font-weight:800;font-size:32px;letter-spacing:-0.04em;line-height:1.1;padding:4px 14px;min-height:44px;display:inline-flex;align-items:center}.mb-word b{color:var(--c-gold);font-weight:800}.mb-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.mb-pill{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--c-ink)!important;border:2px solid transparent}.mb-pill:hover{filter:brightness(1.08)}.mb-pill[aria-current=page]{border-color:var(--c-snow);box-shadow:0 0 0 2px var(--c-ink) inset}.mb-ghost{background:transparent;color:var(--c-snow)!important;border-color:var(--c-fog)}.trk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.trk-card{position:relative}.trk-card:not(:last-child)::after{content:"→";position:absolute;right:-24px;top:50%;transform:translateY(-50%);width:22px;text-align:center;font-weight:800;font-size:20px;color:var(--c-gold)}.trk-card:nth-child(3n)::after{content:none}@media (max-width:900px){.trk{grid-template-columns:repeat(2,minmax(0,1fr))}.trk-card:nth-child(3n)::after{content:"→"}.trk-card:nth-child(2n)::after{content:none}}@media (max-width:600px){.trk{grid-template-columns:1fr;gap:30px}.trk-card:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}}h2{line-height:1.15}@media (max-width:600px){h2{font-size:clamp(26px,7.5vw,32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}.mb-in{gap:4px;padding:6px 0 8px}.mb-word{font-size:29px}.mb-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:center;max-width:100%;box-sizing:border-box;padding:2px 12px;scrollbar-width:none}.mb-nav::-webkit-scrollbar{display:none}.mb-pill{flex:0 0 auto}.fab{width:46px!important;height:46px!important}}@media (max-width:360px){.mb-pill{padding:0 9px;font-size:13px}}
 </style>
 <style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:76px}</style>
 </head>
@@ -56,7 +56,7 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0">
 <span style="display: inline-block; background: var(--c-gold); color: var(--c-ink); font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 18px">100% free · No sign-up</span>
-<h1 style="margin: 0 0 16px; font-size: clamp(42px, 7vw, 80px); line-height: 1.0; font-weight: 800; letter-spacing: -0.035em">Less in your head. <span style="color: var(--c-gold)">More done on the floor.</span></h1>
+<h1 style="margin: 0 0 16px; font-size: clamp(26px, 7vw, 66px); line-height: 1.08; font-weight: 800; letter-spacing: -0.035em">Less in your head.<br><span style="color: var(--c-gold); white-space: nowrap">More done on the floor.</span></h1>
 <p style="margin: 0 0 28px; font-size: clamp(19px, 2.2vw, 23px); font-style: italic; color: color-mix(in srgb, var(--c-snow) 84%, var(--c-navy)); max-width: 620px">Free Lean tools that make your business run better without adding more software.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
 <a class="cta" href="#library" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; font-size: 18px">Grab the free tools</a>
@@ -167,40 +167,40 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <div style="max-width: 1200px; margin: 0 auto">
 <p style="margin: 0 0 8px; color: var(--c-sky); font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px">Track record</p>
 <h2 style="margin: 0 0 32px; font-size: 40px">Where I've done this work</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px">
+<div class="trk">
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Panera Bread</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Panera Bread</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">🥪</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Line cook to back-of-house manager</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">Started on sandwiches and salads. As prep cook I tracked how much food we wasted each day and set up prep for the next, working with stocking, deliveries and inventory orders. Ran the back of house before I left for the Marine Corps.</p>
 </div>
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">U.S. Marine Corps</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">U.S. Marine Corps</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">🎖️</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Corporal, 1st Marine Division</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">IT coordination, security platoon, rifle and pistol coach. Secret clearance.</p>
 </div>
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Summit Consulting</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Summit Consulting</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">🏛️</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Federal project manager</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">Ran programs for the Departments of Labor, Treasury and Education.</p>
 </div>
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Scrum Inc.</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Scrum Inc.</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">🔄</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Agile and Lean consultant</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">Coached enterprise teams on Scrum, flow and continuous improvement.</p>
 </div>
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Lean operations</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Lean operations</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">🏭</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Production line consultant</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">Improved medical device production lines as a Lean Black Belt.</p>
 </div>
 
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Today</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">Today</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">💼</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">Business Consultant</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">Helping small businesses simplify HR, payroll, benefits and workers' comp. Details on LinkedIn.</p>
 </div>
@@ -328,7 +328,7 @@ Thanks,
 <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0">
 <span style="display: inline-block; background: var(--c-gold); color: var(--c-ink); font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 18px">100% free · No sign-up</span>
-<h1 style="margin: 0 0 16px; font-size: clamp(42px, 7vw, 80px); line-height: 1.0; font-weight: 800; letter-spacing: -0.035em">Less in your head. <span style="color: var(--c-gold)">More done on the floor.</span></h1>
+<h1 style="margin: 0 0 16px; font-size: clamp(26px, 7vw, 66px); line-height: 1.08; font-weight: 800; letter-spacing: -0.035em">Less in your head.<br><span style="color: var(--c-gold); white-space: nowrap">More done on the floor.</span></h1>
 <p style="margin: 0 0 28px; font-size: clamp(19px, 2.2vw, 23px); font-style: italic; color: color-mix(in srgb, var(--c-snow) 84%, var(--c-navy)); max-width: 620px">Free Lean tools that make your business run better without adding more software.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
 <a class="cta" href="#library" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; font-size: 18px">Grab the free tools</a>
@@ -439,10 +439,10 @@ Thanks,
 <div style="max-width: 1200px; margin: 0 auto">
 <p style="margin: 0 0 8px; color: var(--c-sky); font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px">Track record</p>
 <h2 style="margin: 0 0 32px; font-size: 40px">Where I've done this work</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px">
+<div class="trk">
 <sc-for list="{{jobs}}" as="j" hint-placeholder-count="5">
-<div style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
-<p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">{{j.where}}</p>
+<div class="trk-card" style="background: var(--c-fog); color: var(--c-ink); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><p style="margin: 0; font-size: 13px; font-weight: 700; color: var(--c-green); letter-spacing: 1px; text-transform: uppercase">{{j.where}}</p><span aria-hidden="true" style="font-size: 26px; line-height: 1">{{j.icon}}</span></div>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25">{{j.role}}</h3>
 <p style="margin: 0; color: var(--c-ink); font-size: 16px">{{j.desc}}</p>
 </div>
@@ -655,12 +655,12 @@ class Component extends DCLogic {
       setName: (e) => this.setState({ name: e.target.value }),
       setBiz: (e) => this.setState({ biz: e.target.value }),
       jobs: [
-        { where: 'Panera Bread', role: 'Line cook to back-of-house manager', desc: 'Started on sandwiches and salads. As prep cook I tracked how much food we wasted each day and set up prep for the next, working with stocking, deliveries and inventory orders. Ran the back of house before I left for the Marine Corps.' },
-        { where: 'U.S. Marine Corps', role: 'Corporal, 1st Marine Division', desc: 'IT coordination, security platoon, rifle and pistol coach. Secret clearance.' },
-        { where: 'Summit Consulting', role: 'Federal project manager', desc: 'Ran programs for the Departments of Labor, Treasury and Education.' },
-        { where: 'Scrum Inc.', role: 'Agile and Lean consultant', desc: 'Coached enterprise teams on Scrum, flow and continuous improvement.' },
-        { where: 'Lean operations', role: 'Production line consultant', desc: 'Improved medical device production lines as a Lean Black Belt.' },
-        { where: 'Today', role: 'Business Consultant', desc: 'Helping small businesses simplify HR, payroll, benefits and workers\' comp. Details on LinkedIn.' }
+        { where: 'Panera Bread', icon: '🥪', role: 'Line cook to back-of-house manager', desc: 'Started on sandwiches and salads. As prep cook I tracked how much food we wasted each day and set up prep for the next, working with stocking, deliveries and inventory orders. Ran the back of house before I left for the Marine Corps.' },
+        { where: 'U.S. Marine Corps', icon: '🎖️', role: 'Corporal, 1st Marine Division', desc: 'IT coordination, security platoon, rifle and pistol coach. Secret clearance.' },
+        { where: 'Summit Consulting', icon: '🏛️', role: 'Federal project manager', desc: 'Ran programs for the Departments of Labor, Treasury and Education.' },
+        { where: 'Scrum Inc.', icon: '🔄', role: 'Agile and Lean consultant', desc: 'Coached enterprise teams on Scrum, flow and continuous improvement.' },
+        { where: 'Lean operations', icon: '🏭', role: 'Production line consultant', desc: 'Improved medical device production lines as a Lean Black Belt.' },
+        { where: 'Today', icon: '💼', role: 'Business Consultant', desc: 'Helping small businesses simplify HR, payroll, benefits and workers\' comp. Details on LinkedIn.' }
       ],
       tools: [
         t('Lean', '5S Starter Kit', 'The 5 steps, a 30-day rollout plan, red tags, an audit scorecard and a before-and-after log.', '5s-starter-kit.html', 'var(--c-gold)'),
