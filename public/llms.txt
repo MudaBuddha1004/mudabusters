@@ -1,6 +1,6 @@
 # mudabusters
 
-> Free Lean and focus tools for owners and managers of 5 to 50 person teams. Made by Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona. Everything is free with no sign-up.
+> Free Lean and focus tools for owners and managers of 5 to 50 person teams. Made by Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona. Everything is free with no sign-up. The name is one word, also written MudaBusters. It comes from muda, the Lean word for waste.
 
 ## Tools
 
@@ -10,6 +10,12 @@
 - [Amygdala: Your Brain's Smoke Alarm at Work](https://mudabusters.com/amygdala.html): What the amygdala does when you're stressed or angry at work, with plain examples and simple ways to keep a clear head.
 - [Hippocampus: How Memory Works for Training and Learning](https://mudabusters.com/hippocampus.html): How the hippocampus files memories, why sleep matters, and how to train new people so it sticks. Plain English with real examples.
 - [Dopamine and the Reward System at Work](https://mudabusters.com/reward-system.html): How dopamine drives motivation and distraction, and how to use small wins and visible progress to keep a team moving.
+- [Cerebellum: How Muscle Memory and Skills Are Learned](https://mudabusters.com/cerebellum.html): How the cerebellum turns practice into skill, with examples from the trades, home and school, and simple ways to learn hands-on work faster.
+- [Insula: Gut Feelings, Hunger and Burnout at Work](https://mudabusters.com/insula.html): How the insula turns body signals into gut feelings, and simple ways to notice hunger, stress and burnout before they cause mistakes.
+- [Anterior Cingulate: Your Brain's Error Detector at Work](https://mudabusters.com/anterior-cingulate.html): How the anterior cingulate spots mistakes, and simple ways to catch more errors on the job with double-checks and blame-free reviews.
+- [Hypothalamus: Stress, Sleep and Hunger at Work](https://mudabusters.com/hypothalamus.html): How the hypothalamus runs your stress response, sleep and hunger, and simple ways to recover from long stretches of pressure at work.
+- [Thalamus: Your Brain's Attention Gate](https://mudabusters.com/thalamus.html): How the thalamus filters what reaches your attention, and simple ways to protect your focus from phones, noise and interruptions.
+- [Your Brain at Work: How the Parts Work Together](https://mudabusters.com/your-brain-at-work.html): An interactive map of ten brain parts, how they hand work to each other during a normal day, and six small moves to try today.
 - [Emotional Intelligence at Work: Leading Through Change](https://mudabusters.com/emotions-at-work.html): Name it to tame it, make it safe to speak up, and roll out one change at a time. Brain-based tips for leaders and crews.
 - [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner that sorts your to-do list into a plan.
 - [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
