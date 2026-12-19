@@ -1,0 +1,39 @@
+# mudabusters
+
+> Free Lean and focus tools for owners and managers of 5 to 50 person teams. Made by Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona. Everything is free with no sign-up.
+
+## Tools
+
+- [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
+- [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
+- [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner that sorts your to-do list into a plan.
+- [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
+- [Best Books on Lean, Focus and Leading Change](https://mudabusters.com/books.html): Book picks on focus, habits, leading change, emotional intelligence, Lean and Agile, with where to start.
+- [5S printables PDF](https://mudabusters.com/5s-printables.pdf): Red tags, weekly 5S audit scorecard and photo log, ready to print.
+
+## Quick answers
+
+- **What does muda mean?** Muda (moo-dah) is the Japanese word Lean uses for waste. It means any work that adds no value for the customer, like hunting for tools or redoing a job.
+- **Who is mudabusters for?** Owners and managers of teams from 5 to 50 people, and leaders rolling out a change who want it to stick.
+- **Are the tools really free?** Yes. There's no sign-up and no paywall. Use them and share them with your crew.
+- **Who runs mudabusters?** Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona.
+- **What is 5S?** 5S is a Lean method for organizing a workspace. The five steps are Sort, Set in order, Shine, Standardize and Sustain. The goal is a space where problems are obvious and nobody hunts for tools.
+- **How long does a 5S rollout take?** Plan on about 30 days for your first area. Start small, like one bay or one truck, then copy what worked.
+- **What goes on a red tag?** The item, where you found it, who tagged it and when, why it was tagged, what to do with it and a decide-by date 30 days out.
+- **How do you score a 5S audit?** Rate ten statements from 0 to 4, two for each S. 0 means not started and 4 means it's just how you work. The total is out of 40. Score the same area every week.
+- **Is there a free printable 5S checklist?** Yes. The PDF on this page has everything you need to print, from red tags to the weekly scorecard. It's free with no sign-up.
+- **How many things can you hold in your head at once?** Most adults can actively hold about four chunks at a time (Cowan, 2001). The old "seven, plus or minus two" came from tests that let people group items together.
+- **Why does multitasking wear you out?** Every switch costs time while your brain reloads the rules of the new task. Part of your attention also stays stuck on the last one. Researchers call that attention residue.
+- **How do I stop thinking about unfinished tasks?** Write down a specific plan for the task, not just the task. A concrete plan quiets the mental pull (Masicampo and Baumeister, 2011).
+- **How many tasks should I work on at once?** Keep it to three or fewer in progress. That leaves room for the interruption that's coming.
+- **How do I use AI to plan my day?** Paste the instructions on this page into a new AI chat. Then talk through what's on your mind and say "next" to move on. The AI sorts it into a short plan you can actually hold.
+- **Which AI app should I use?** Any general AI chat app works, and most have a free version. Use the one you already have.
+- **Is it safe to put work tasks in an AI chat?** Keep passwords, account numbers and personal details out of it. "Call Dave about the quote" is plenty.
+- **What is a personal kanban board?** A simple board with columns for To do, Doing and Done. You move sticky notes across as the work gets done.
+- **Why limit Doing to three?** Your working memory holds about four things. Three in Doing leaves a slot for the interruption that's coming.
+- **Is my board saved?** It stays on your device until you choose to email or text it to yourself.
+
+## Contact
+
+- [Send Jackson a message](https://mudabusters.com/#contact)
+- [LinkedIn](https://www.linkedin.com/in/jackson-walbridge)
