@@ -43,7 +43,7 @@
       const name = a.name;
       if (name.startsWith('hint-')) continue;
       const m = a.value.match(ONLY);
-      if (name.startsWith('on') && m) { const fn = lookup(m[1], ctx); if (typeof fn === 'function') el.addEventListener(name.slice(2), fn); continue; }
+      if ((name.startsWith('on') || name.startsWith('data-on')) && m) { const fn = lookup(m[1], ctx); if (typeof fn === 'function') el.addEventListener(name.replace(/^data-/, '').slice(2), fn); continue; }
       if (m && (name === 'checked' || name === 'value')) { const v = lookup(m[1], ctx); if (name === 'checked') el.checked = !!v; else el.value = v == null ? '' : v; if (name === 'value' && el.tagName !== 'TEXTAREA') el.setAttribute('value', v == null ? '' : v); continue; }
       el.setAttribute(name, m ? (lookup(m[1], ctx) ?? '') : interp(a.value, ctx));
     }

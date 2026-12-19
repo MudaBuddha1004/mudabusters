@@ -393,7 +393,7 @@ Thanks,
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px">
 <a href="services.html#top" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; background: var(--c-ink); color: var(--c-snow)">See services</a>
-<a href="#contact" onClick="{{pickCall}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; border: 2px solid var(--c-ink); color: var(--c-ink)">Book a 15-minute call</a>
+<a href="#contact" data-onclick="{{pickCall}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; border: 2px solid var(--c-ink); color: var(--c-ink)">Book a 15-minute call</a>
 </div>
 </article>
 <article style="background: var(--c-fog); color: var(--c-ink); border-radius: 16px; padding: 28px; border-top: 8px solid var(--c-sky); display: flex; flex-direction: column; gap: 12px">
@@ -404,7 +404,7 @@ Thanks,
 <li>Payroll and payroll taxes</li><li>Employee benefits</li><li>Workers' comp</li><li>HR support and compliance help</li>
 </ul>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px">
-<a href="#contact" onClick="{{pickQuote}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; border: 2px solid var(--c-ink); color: var(--c-ink)">Get a PEO quote</a>
+<a href="#contact" data-onclick="{{pickQuote}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; border: 2px solid var(--c-ink); color: var(--c-ink)">Get a PEO quote</a>
 </div>
 </article>
 </div>
@@ -467,40 +467,40 @@ Thanks,
 <p style="margin: 0; font-weight: 700">1. What can I help with?</p>
 <div role="group" aria-label="What can I help with?" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
 <sc-for list="{{msgs}}" as="m" hint-placeholder-count="5">
-<button type="button" aria-pressed="{{m.pressed}}" onClick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button>
+<button type="button" aria-pressed="{{m.pressed}}" data-onclick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button>
 </sc-for>
 </div>
 <p style="margin: 8px 0 0; font-weight: 700">2. Who's it from?</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px">
 <label for="cname" style="font-weight: 600; font-size: 15px">Your name</label>
-<input id="cname" type="text" value="{{name}}" onInput="{{setName}}" placeholder="Pat Smith" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cname" type="text" value="{{name}}" data-oninput="{{setName}}" placeholder="Pat Smith" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 <div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px">
 <label for="cbiz" style="font-weight: 600; font-size: 15px">Company</label>
-<input id="cbiz" type="text" value="{{biz}}" onInput="{{setBiz}}" placeholder="Smith Electric" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cbiz" type="text" value="{{biz}}" data-oninput="{{setBiz}}" placeholder="Smith Electric" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 </div>
 <sc-if value="{{isQuote}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 6px">
 <label for="cemp" style="font-weight: 600; font-size: 15px">Employees</label>
-<input id="cemp" type="text" value="{{emp}}" onInput="{{setEmp}}" placeholder="12" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cemp" type="text" value="{{emp}}" data-oninput="{{setEmp}}" placeholder="12" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 6px">
 <label for="cstate" style="font-weight: 600; font-size: 15px">State(s)</label>
-<input id="cstate" type="text" value="{{st}}" onInput="{{setSt}}" placeholder="Arizona" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cstate" type="text" value="{{st}}" data-oninput="{{setSt}}" placeholder="Arizona" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px">
 <label for="cprov" style="font-weight: 600; font-size: 15px">Current payroll or PEO</label>
-<input id="cprov" type="text" value="{{prov}}" onInput="{{setProv}}" placeholder="Who you use today" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cprov" type="text" value="{{prov}}" data-oninput="{{setProv}}" placeholder="Who you use today" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 </div>
 </sc-if>
 <sc-if value="{{hasDetail}}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="cdetail" style="font-weight: 600; font-size: 15px">{{detailLabel}}</label>
-<input id="cdetail" type="text" value="{{detail}}" onInput="{{setDetail}}" placeholder="{{detailPh}}" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
+<input id="cdetail" type="text" value="{{detail}}" data-oninput="{{setDetail}}" placeholder="{{detailPh}}" style="min-height: 48px; padding: 0 14px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; font-family: inherit">
 </div>
 </sc-if>
 <div style="background: var(--c-snow); border: 2px solid var(--c-slate); border-radius: 10px; padding: 16px 18px; margin-top: 4px">
@@ -519,7 +519,7 @@ Thanks,
 <p style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--c-green)">Free, once a month</p>
 <h2 style="margin: 0 0 10px; font-size: 32px; line-height: 1.15">The Muda Busters Monthly Toolbox</h2>
 <p style="margin: 0 0 20px; font-size: 18px">One practical tool a month to cut busywork and keep your team on track. No fluff and no sales pitches. Just useful tools.</p>
-<a href="#contact" onClick="{{joinList}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; background: var(--c-ink); color: var(--c-snow)">Join the Toolbox</a>
+<a href="#contact" data-onclick="{{joinList}}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; font-weight: 700; font-size: 17px; text-decoration: none; border-radius: 10px; background: var(--c-ink); color: var(--c-snow)">Join the Toolbox</a>
 </div>
 <div style="flex: 1 1 240px; min-width: 0; background: var(--c-snow); border: 2px dashed var(--c-slate); border-radius: 12px; padding: 18px">
 <p style="margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--c-slate)">Next up in the Toolbox</p>
@@ -542,7 +542,7 @@ Thanks,
 
 <footer style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 56px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; color: color-mix(in srgb, var(--c-snow) 84%, var(--c-navy)); font-size: 15px">
 <span>© 2026 mudabusters · Flagstaff, Arizona</span>
-<a href="#contact" onClick="{{askGeneral}}" style="color: var(--c-sky); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center">Have a question? Ask me here</a>
+<a href="#contact" data-onclick="{{askGeneral}}" style="color: var(--c-sky); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center">Have a question? Ask me here</a>
 </footer>
 
 <div style="position: fixed; right: 14px; bottom: 14px; z-index: 50; display: flex; flex-direction: column; align-items: flex-end; gap: 12px">
@@ -550,20 +550,20 @@ Thanks,
 <div role="dialog" aria-label="Quick feedback" style="width: 300px; max-width: calc(100vw - 40px); background: var(--c-fog); color: var(--c-ink); border-radius: 16px; padding: 20px; box-shadow: 0 12px 32px color-mix(in srgb, var(--c-ink) 45%, transparent); display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
 <p style="margin: 0; font-weight: 700; font-size: 18px">Quick feedback</p>
-<button type="button" onClick="{{fbToggle}}" aria-label="Close feedback" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--c-ink); font-size: 26px; line-height: 1; cursor: pointer">×</button>
+<button type="button" data-onclick="{{fbToggle}}" aria-label="Close feedback" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--c-ink); font-size: 26px; line-height: 1; cursor: pointer">×</button>
 </div>
 <p style="margin: 0; font-size: 15px">How was this page?</p>
 <div role="group" aria-label="Rating" style="display: flex; gap: 8px">
 <sc-for list="{{fbRates}}" as="r" hint-placeholder-count="3">
-<button type="button" aria-pressed="{{r.pressed}}" onClick="{{r.pick}}" style="{{r.style}}">{{r.label}}</button>
+<button type="button" aria-pressed="{{r.pressed}}" data-onclick="{{r.pick}}" style="{{r.style}}">{{r.label}}</button>
 </sc-for>
 </div>
 <label for="fbtext" style="font-size: 15px; font-weight: 600">Anything to add? (optional)</label>
-<textarea id="fbtext" rows="3" value="{{fbText}}" onInput="{{fbSetText}}" placeholder="What would make it better?" style="padding: 10px 12px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; resize: vertical; background: var(--c-snow); color: var(--c-ink)"></textarea>
+<textarea id="fbtext" rows="3" value="{{fbText}}" data-oninput="{{fbSetText}}" placeholder="What would make it better?" style="padding: 10px 12px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; resize: vertical; background: var(--c-snow); color: var(--c-ink)"></textarea>
 <a class="cta" href="{{fbHref}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; font-weight: 700; text-decoration: none; border-radius: 8px">Send feedback</a>
 </div>
 </sc-if>
-<button type="button" onClick="{{fbToggle}}" class="fab" aria-label="Give feedback" aria-expanded="{{fbExpanded}}" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--c-snow); background: var(--c-slate); color: var(--c-snow); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px color-mix(in srgb, var(--c-ink) 45%, transparent)">
+<button type="button" data-onclick="{{fbToggle}}" class="fab" aria-label="Give feedback" aria-expanded="{{fbExpanded}}" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--c-snow); background: var(--c-slate); color: var(--c-snow); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px color-mix(in srgb, var(--c-ink) 45%, transparent)">
 <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: var(--c-snow)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14h4"/></svg>
 </button>
 </div>

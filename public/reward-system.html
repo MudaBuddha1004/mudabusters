@@ -209,20 +209,20 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <div role="dialog" aria-label="Quick feedback" style="width: 300px; max-width: calc(100vw - 40px); background: var(--c-fog); color: var(--c-ink); border-radius: 16px; padding: 20px; box-shadow: 0 12px 32px color-mix(in srgb, var(--c-ink) 45%, transparent); display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
 <p style="margin: 0; font-weight: 700; font-size: 18px">Quick feedback</p>
-<button type="button" onClick="{{fbToggle}}" aria-label="Close feedback" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--c-ink); font-size: 26px; line-height: 1; cursor: pointer">×</button>
+<button type="button" data-onclick="{{fbToggle}}" aria-label="Close feedback" style="width: 44px; height: 44px; border: 0; background: transparent; color: var(--c-ink); font-size: 26px; line-height: 1; cursor: pointer">×</button>
 </div>
 <p style="margin: 0; font-size: 15px">How was this page?</p>
 <div role="group" aria-label="Rating" style="display: flex; gap: 8px">
 <sc-for list="{{fbRates}}" as="r" hint-placeholder-count="3">
-<button type="button" aria-pressed="{{r.pressed}}" onClick="{{r.pick}}" style="{{r.style}}">{{r.label}}</button>
+<button type="button" aria-pressed="{{r.pressed}}" data-onclick="{{r.pick}}" style="{{r.style}}">{{r.label}}</button>
 </sc-for>
 </div>
 <label for="fbtext" style="font-size: 15px; font-weight: 600">Anything to add? (optional)</label>
-<textarea id="fbtext" rows="3" value="{{fbText}}" onInput="{{fbSetText}}" placeholder="What would make it better?" style="padding: 10px 12px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; resize: vertical; background: var(--c-snow); color: var(--c-ink)"></textarea>
+<textarea id="fbtext" rows="3" value="{{fbText}}" data-oninput="{{fbSetText}}" placeholder="What would make it better?" style="padding: 10px 12px; border: 2px solid var(--c-slate); border-radius: 8px; font-size: 16px; resize: vertical; background: var(--c-snow); color: var(--c-ink)"></textarea>
 <a class="cta" href="{{fbHref}}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; font-weight: 700; text-decoration: none; border-radius: 8px">Send feedback</a>
 </div>
 </sc-if>
-<button type="button" onClick="{{fbToggle}}" class="fab" aria-label="Give feedback" aria-expanded="{{fbExpanded}}" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--c-snow); background: var(--c-slate); color: var(--c-snow); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px color-mix(in srgb, var(--c-ink) 45%, transparent)">
+<button type="button" data-onclick="{{fbToggle}}" class="fab" aria-label="Give feedback" aria-expanded="{{fbExpanded}}" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--c-snow); background: var(--c-slate); color: var(--c-snow); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px color-mix(in srgb, var(--c-ink) 45%, transparent)">
 <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: var(--c-snow)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14h4"/></svg>
 </button>
 </div>
