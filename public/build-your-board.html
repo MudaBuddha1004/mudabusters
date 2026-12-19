@@ -32,7 +32,7 @@ a{color:var(--c-sky)}a:hover{color:var(--c-gold)}
 input{background:var(--c-snow);color:var(--c-ink)}input:focus{outline:3px solid var(--c-amber);outline-offset:2px}
 button:focus-visible,a:focus-visible{outline:3px solid var(--c-amber);outline-offset:2px}
 body,h1,h2,h3,button,input,textarea{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif}
-h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--c-green) 97%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-slate)}.mb-in{max-width:1200px;margin:0 auto;padding:8px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:6px}.mb-word{color:var(--c-snow)!important;text-decoration:none;font-weight:800;font-size:23px;letter-spacing:-0.04em;line-height:1.2}.mb-word b{color:var(--c-gold);font-weight:800}.mb-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.mb-pill{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--c-ink)!important;border:2px solid transparent}.mb-pill:hover{filter:brightness(1.08)}.mb-pill[aria-current=page]{border-color:var(--c-snow);box-shadow:0 0 0 2px var(--c-ink) inset}.mb-ghost{background:transparent;color:var(--c-snow)!important;border-color:var(--c-fog)}h2{line-height:1.15}@media (max-width:600px){h2{font-size:clamp(26px,7.5vw,32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}.mb-in{gap:4px;padding:6px 0 8px}.mb-word{font-size:21px}.mb-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;max-width:100%;box-sizing:border-box;padding:2px 12px;scrollbar-width:none}.mb-nav::-webkit-scrollbar{display:none}.mb-pill{flex:0 0 auto}.fab{width:46px!important;height:46px!important}}
+h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--c-green) 97%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-slate)}.mb-in{max-width:1200px;margin:0 auto;padding:8px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:6px}.mb-word{color:var(--c-snow)!important;text-decoration:none;font-weight:800;font-size:23px;letter-spacing:-0.04em;line-height:1.2}.mb-word b{color:var(--c-gold);font-weight:800}.mb-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.mb-pill{display:inline-flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;color:var(--c-ink)!important;border:2px solid transparent}.mb-pill:hover{filter:brightness(1.08)}.mb-pill[aria-current=page]{border-color:var(--c-snow);box-shadow:0 0 0 2px var(--c-ink) inset}.mb-ghost{background:transparent;color:var(--c-snow)!important;border-color:var(--c-fog)}h2{line-height:1.15}@media (max-width:600px){h2{font-size:clamp(26px,7.5vw,32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}.mb-in{gap:4px;padding:6px 0 8px}.mb-word{font-size:21px}.mb-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:center;max-width:100%;box-sizing:border-box;padding:2px 12px;scrollbar-width:none}.mb-nav::-webkit-scrollbar{display:none}.mb-pill{flex:0 0 auto}.fab{width:46px!important;height:46px!important}}@media (max-width:360px){.mb-pill{padding:0 9px;font-size:13px}}
 
 </style>
 <style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:76px}</style>
@@ -44,12 +44,11 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <header class="mb-head">
 <div class="mb-in">
 <a class="mb-word" href="index.html#top" aria-label="mudabusters home">muda<b>busters</b></a>
-<nav aria-label="Free tools" class="mb-nav">
-<a class="mb-pill" href="5s-starter-kit.html#top" style="background: var(--c-gold)">5S kit</a>
-<a class="mb-pill" href="4-slot-brain.html#top" style="background: var(--c-sky)">4-slot brain</a>
-<a class="mb-pill" href="ai-thinking-partner.html#top" style="background: #F4A896">AI partner</a>
-<a class="mb-pill" href="build-your-board.html#top" aria-current="page" style="background: #CDB8EC">Build a board</a>
-<a class="mb-pill mb-ghost" href="index.html#contact">Contact</a>
+<nav aria-label="Main" class="mb-nav">
+<a class="mb-pill" href="index.html#library" style="background: var(--c-gold)">Free tools</a>
+<a class="mb-pill" href="services.html#top" style="background: var(--c-sky)">Services</a>
+<a class="mb-pill" href="index.html#about" style="background: #F4A896">About</a>
+<a class="mb-pill" href="index.html#contact" style="background: #CDB8EC">Contact</a>
 </nav>
 </div>
 </header>
@@ -108,7 +107,7 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <section style="background: color-mix(in srgb, var(--c-slate) 24%, transparent); padding: 48px 24px 72px">
 <div style="max-width: 1100px; margin: 0 auto">
 <p style="margin: 0 0 8px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px; color: var(--c-sky)">Take it with you</p>
-<h2 style="margin: 0 0 20px; font-size: 30px">Send your board to yourself</h2>
+<h2 style="margin: 0 0 20px; font-size: 30px">Save or send your board</h2>
 <div style="background: var(--c-fog); color: var(--c-ink); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 6px; max-width: 420px">
 <label for="myemail" style="font-weight: 600; font-size: 15px">Your email (for the email option)</label>
@@ -120,7 +119,8 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <a class="btn2l" href="sms:?&amp;body=MY%20BOARD%0A%0ADOING%20(0%20of%203)%0A-%20(empty)%0A%0ATO%20DO%0A-%20(empty)%0A%0ADONE%0A-%20(empty)%0A%0ABuilt%20with%20the%20free%20board%20tool%20from%20Muda%20Busters" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; font-weight: 700; text-decoration: none; border-radius: 8px">Text it to me</a>
 <button type="button" class="btn2l" style="min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer">Copy as text</button>
 </div>
-<p style="margin: 0; font-size: 14px; color: var(--c-ink)">Your board stays on this device only, until you choose to send it.</p>
+<button type="button" class="cta" style="align-self: flex-start; min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer; border: 0">Copy my board link</button>
+<p style="margin: 0; font-size: 14px; color: var(--c-ink)">Your board saves on this device. To open it somewhere else, copy your board link or send it to yourself. The link is in every email and text. Nothing is stored on our side.</p>
 </div>
 </div>
 </section>
@@ -148,12 +148,11 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <header class="mb-head">
 <div class="mb-in">
 <a class="mb-word" href="index.html#top" aria-label="mudabusters home">muda<b>busters</b></a>
-<nav aria-label="Free tools" class="mb-nav">
-<a class="mb-pill" href="5s-starter-kit.html#top" style="background: var(--c-gold)">5S kit</a>
-<a class="mb-pill" href="4-slot-brain.html#top" style="background: var(--c-sky)">4-slot brain</a>
-<a class="mb-pill" href="ai-thinking-partner.html#top" style="background: #F4A896">AI partner</a>
-<a class="mb-pill" href="build-your-board.html#top" aria-current="page" style="background: #CDB8EC">Build a board</a>
-<a class="mb-pill mb-ghost" href="index.html#contact">Contact</a>
+<nav aria-label="Main" class="mb-nav">
+<a class="mb-pill" href="index.html#library" style="background: var(--c-gold)">Free tools</a>
+<a class="mb-pill" href="services.html#top" style="background: var(--c-sky)">Services</a>
+<a class="mb-pill" href="index.html#about" style="background: #F4A896">About</a>
+<a class="mb-pill" href="index.html#contact" style="background: #CDB8EC">Contact</a>
 </nav>
 </div>
 </header>
@@ -241,7 +240,7 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <section style="background: color-mix(in srgb, var(--c-slate) 24%, transparent); padding: 48px 24px 72px">
 <div style="max-width: 1100px; margin: 0 auto">
 <p style="margin: 0 0 8px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px; color: var(--c-sky)">Take it with you</p>
-<h2 style="margin: 0 0 20px; font-size: 30px">Send your board to yourself</h2>
+<h2 style="margin: 0 0 20px; font-size: 30px">Save or send your board</h2>
 <div style="background: var(--c-fog); color: var(--c-ink); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 6px; max-width: 420px">
 <label for="myemail" style="font-weight: 600; font-size: 15px">Your email (for the email option)</label>
@@ -253,7 +252,8 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <a class="btn2l" href="{{smsHref}}" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; font-weight: 700; text-decoration: none; border-radius: 8px">Text it to me</a>
 <button type="button" class="btn2l" onClick="{{copy}}" style="min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer">{{copyLabel}}</button>
 </div>
-<p style="margin: 0; font-size: 14px; color: var(--c-ink)">Your board stays on this device only, until you choose to send it.</p>
+<button type="button" class="cta" onClick="{{copyLink}}" style="align-self: flex-start; min-height: 48px; padding: 0 24px; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer; border: 0">{{linkLabel}}</button>
+<p style="margin: 0; font-size: 14px; color: var(--c-ink)">Your board saves on this device. To open it somewhere else, copy your board link or send it to yourself. The link is in every email and text. Nothing is stored on our side.</p>
 </div>
 </div>
 </section>
@@ -294,6 +294,15 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 <script type="text/plain" id="dc-logic">
 class Component extends DCLogic {
   componentDidMount() {
+    try {
+      const h = window.location.hash || '';
+      if (h.indexOf('#board=') === 0) {
+        const raw = JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(h.slice(7))))));
+        const cards = raw.map((r, i) => ({ id: 'l' + i + '-' + Date.now(), col: ['todo', 'doing', 'done'][r[0]] || 'todo', text: String(r[1]).slice(0, 200) }));
+        this.save(cards); this.setState({ cards, fromLink: true });
+        return;
+      }
+    } catch (e) {}
     try { const saved = JSON.parse(window.localStorage.getItem('jaw-board') || 'null'); if (saved && saved.cards) this.setState({ cards: saved.cards }); } catch (e) {}
   }
   save(cards) { try { window.localStorage.setItem('jaw-board', JSON.stringify({ cards })); } catch (e) {} }
@@ -341,9 +350,15 @@ class Component extends DCLogic {
     const done = view('done', [['Remove', remove, 'Remove']]);
     const list = (col) => cards.filter((c) => c.col === col).map((c) => '- ' + c.text).join('\n') || '- (empty)';
     const text = 'MY BOARD\n\nDOING (' + doingCount + ' of 3)\n' + list('doing') + '\n\nTO DO\n' + list('todo') + '\n\nDONE\n' + list('done') + '\n\nBuilt with the free board tool from Muda Busters';
+    let boardLink = '';
+    try {
+      const packed = cards.map((c) => [['todo', 'doing', 'done'].indexOf(c.col), c.text]);
+      boardLink = window.location.origin + window.location.pathname + '#board=' + encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(packed)))));
+    } catch (e) {}
+    const textOut = text + (cards.length && boardLink ? '\n\nOpen this board again: ' + boardLink : '');
     const me = (st.email || '').trim();
     const cc = !!st.cc;
-    let mailHref = 'mailto:' + encodeURIComponent(me) + '?subject=' + encodeURIComponent('My board') + '&body=' + encodeURIComponent(text);
+    let mailHref = 'mailto:' + encodeURIComponent(me) + '?subject=' + encodeURIComponent('My board') + '&body=' + encodeURIComponent(textOut);
     return { ...this.fbVals(),
       todo, doing, done,
       todoCount: todo.length + ' cards', doingCount: doingCount + ' of 3', doneCount: done.length + ' cards',
@@ -357,7 +372,10 @@ class Component extends DCLogic {
       toggleCc: () => this.setState({ cc: !cc }),
       mailHref,
       copyHref: 'https://tally.so/r/bZkyz6?' + new URLSearchParams({ topic: 'My board', message: text, page: 'Build your board' }).toString(),
-      smsHref: 'sms:?&body=' + encodeURIComponent(text),
+      smsHref: 'sms:?&body=' + encodeURIComponent(textOut),
+      linkLabel: st.linked ? 'Link copied. Bookmark it or save it in your notes.' : 'Copy my board link',
+      fromLink: !!st.fromLink,
+      copyLink: () => { try { navigator.clipboard.writeText(boardLink).then(() => this.setState({ linked: true })); } catch (e) {} },
       copyLabel: st.copied ? 'Copied!' : 'Copy as text',
       copy: () => { try { navigator.clipboard.writeText(text).then(() => this.setState({ copied: true })); } catch (e) {} }
     };
