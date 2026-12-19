@@ -62,5 +62,12 @@
   render();
   if (comp.componentDidMount) comp.componentDidMount();
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+  try {
+    const v = sessionStorage.getItem('mb-map');
+    if (v !== null) { sessionStorage.removeItem('mb-map'); const m = document.querySelector('.bmap');
+      if (m && !location.hash) window.scrollTo({ top: m.getBoundingClientRect().top + window.scrollY - Number(v), behavior: 'instant' }); }
+  } catch (e) {}
+  document.addEventListener('click', ev => { const a = ev.target.closest && ev.target.closest('.bmap a'); if (!a) return;
+    try { sessionStorage.setItem('mb-map', String(document.querySelector('.bmap').getBoundingClientRect().top)); } catch (e) {} }, true);
   try { const c = document.querySelector('.btab[aria-current]'); if (c) { const w = c.parentElement; w.scrollLeft = c.offsetLeft - w.offsetLeft - 24; } } catch (e) {}
 })();

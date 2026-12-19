@@ -39,7 +39,7 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 .t thead th{background:color-mix(in srgb, var(--c-snow) 84%, var(--c-navy))}
 .t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
 </style>
-<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:76px}</style>
+<style>@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:76px}</style>
 </head>
 <body>
 <div id="app">
