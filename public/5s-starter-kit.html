@@ -22,6 +22,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="mudabusters">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%232F5D50%22/%3E%3Crect x=%2216%22 y=%2214%22 width=%2232%22 height=%2232%22 rx=%223%22 fill=%22%23FFD166%22/%3E%3Cpath d=%22M22 30l7 7 13-14%22 stroke=%22%231B1B1E%22 stroke-width=%225%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+
 <style>
 :root{--c-navy:#14213D;--c-green:#2F5D50;--c-fog:#E6E8EB;--c-amber:#F2A541;--c-gold:#FFD166;--c-slate:#3D5A80;--c-sky:#98C1D9;--c-ink:#1B1B1E;--c-coral:#E76F51;--c-snow:#FAFAF7}
 body{margin:0;background:var(--c-navy);color:var(--c-snow)}
@@ -39,7 +40,7 @@ h1,h2,h3{letter-spacing:-0.02em}.mb-head{position:sticky;top:0;z-index:20;backgr
 .t thead th{background:color-mix(in srgb, var(--c-snow) 84%, var(--c-navy))}
 .t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
 </style>
-<style>@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}[id]{scroll-margin-top:76px}</style>
+<style>@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}@view-transition{navigation:none}.bmap .rg-shape,.bmap .rg-lab{transition:none!important}}[id]{scroll-margin-top:76px}</style>
 </head>
 <body>
 <div id="app">
