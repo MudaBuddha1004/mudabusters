@@ -4,7 +4,10 @@
 
 ## Tools
 
+- [Start Here: Find the Right Free Lean Tool](https://mudabusters.com/start-here.html): Three quick taps tell you which free tool to open first, based on your work and what's bugging you. Or take the operations coach with you.
+- [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Learn the 7 wastes of Lean, do a Gemba walk on your phone and see what the waste costs you. Examples for trades, shops, restaurants, offices and clinics.
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
+- [Food and Your Brain: Hunger, Water, Coffee and Focus](https://mudabusters.com/food-and-your-brain.html): How food, water and coffee change your focus and mood, with easy ideas for the truck, the office and school. Plain English with real research.
 - [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
 - [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that hold up under stress.
 - [Amygdala: Your Brain's Smoke Alarm at Work](https://mudabusters.com/amygdala.html): What the amygdala does when you're stressed or angry at work, with plain examples and simple ways to keep a clear head.
@@ -15,15 +18,25 @@
 - [Anterior Cingulate: Your Brain's Error Detector at Work](https://mudabusters.com/anterior-cingulate.html): How the anterior cingulate spots mistakes, and simple ways to catch more errors on the job with double-checks and blame-free reviews.
 - [Hypothalamus: Stress, Sleep and Hunger at Work](https://mudabusters.com/hypothalamus.html): How the hypothalamus runs your stress response, sleep and hunger, and simple ways to recover from long stretches of pressure at work.
 - [Thalamus: Your Brain's Attention Gate](https://mudabusters.com/thalamus.html): How the thalamus filters what reaches your attention, and simple ways to protect your focus from phones, noise and interruptions.
-- [Your Brain at Work: How the Parts Work Together](https://mudabusters.com/your-brain-at-work.html): An interactive map of ten brain parts, how they hand work to each other during a normal day, and six small moves to try today.
+- [Your Brain at Work: How the Parts Work Together](https://mudabusters.com/your-brain-at-work.html): An interactive map of ten brain parts, how they hand work to each other, three everyday examples and six small moves for calmer conversations.
 - [Emotional Intelligence at Work: Leading Through Change](https://mudabusters.com/emotions-at-work.html): Name it to tame it, make it safe to speak up, and roll out one change at a time. Brain-based tips for leaders and crews.
-- [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner that sorts your to-do list into a plan.
+- [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner for your day or a Scrum Master for your board.
 - [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
 - [Recommended Readings on Lean, Focus and the Brain](https://mudabusters.com/books.html): Book picks on focus, habits, leading change, emotional intelligence, Lean and Agile, with where to start.
 - [5S printables PDF](https://mudabusters.com/5s-printables.pdf): Red tags, weekly 5S audit scorecard and photo log, ready to print.
 
 ## Quick answers
 
+- **What foods are good for your brain?** The MIND diet points to leafy greens, berries, nuts, beans, whole grains, fish and olive oil. People who eat this way tend to keep their thinking skills longer, though a three-year trial did not find a clear difference.
+- **Why do I get so irritable when I skip lunch?** Hunger and a short fuse go together. In one study that followed people for three weeks, they reported more anger and irritability when they were hungrier (Swami et al., 2022).
+- **How late can I drink coffee?** Try stopping at least six hours before bed. In one small study, a large dose of caffeine six hours before bed still cut sleep by more than an hour (Drake et al., 2013).
+- **What are the 7 mudas?** Waiting, extra trips, extra motion, too much stuff, making too much too soon, doing more than needed and fixing mistakes. Taiichi Ohno named them at Toyota. Lean books call them waiting, transportation, motion, inventory, overproduction, over-processing and defects.
+- **What is a Gemba walk?** A Gemba walk means going to where the work happens, watching it and asking the people who do it what gets in their way. You look for problems in the process, not in the person.
+- **How often should an owner do a Gemba walk?** Start with twenty minutes once a week on one job. Going often matters more than going long, because the crew gets used to you asking and starts telling you more.
+- **Are there 7 or 8 wastes?** The original list has seven. Many Lean teams add an eighth, which is people's ideas and skills going unused.
+- **Where should I start with Lean?** Start by watching one job from beginning to end. Once you see where people wait or hunt for things, pick one small problem and fix it this week.
+- **Do I need to know Lean to use these tools?** No. Every tool is in plain English and starts with a step you can do today.
+- **Does the coach save my answers?** No. Your taps stay on this page and clear when you leave. If you copy the coach into an AI chat, your answers go with it.
 - **What does the cerebellum do?** It fine-tunes movement and timing and turns practice into smooth, automatic skill. It also plays a part in some kinds of thinking.
 - **What is the best way to learn a hands-on skill?** Practice slowly at first, in short sessions spread over many days, and do it with your own hands rather than only watching.
 - **What does the insula do?** It tracks signals from inside your body, like heartbeat and hunger, and helps turn them into feelings. It plays a big part in gut feelings.
@@ -57,6 +70,7 @@
 - **How many tasks should I work on at once?** Keep it to three or fewer in progress. That leaves room for the interruption that's coming.
 - **How do I use AI to plan my day?** Paste the instructions on this page into a new AI chat. Then talk through what's on your mind and say "next" to move on. The AI sorts it into a short plan you can actually hold.
 - **Which AI app should I use?** Any general AI chat app works, and most have a free version. Use the one you already have.
+- **Can AI be my Scrum Master?** It can run the routine. Copy the Scrum Master instructions with your board, say "stand-up" and it asks what's done, what's next and what's in the way. You still make the decisions.
 - **Is it safe to put work tasks in an AI chat?** Keep passwords, account numbers and personal details out of it. "Call Dave about the quote" is plenty.
 - **What is a personal kanban board?** A simple board with columns for To do, Doing and Done. You move sticky notes across as the work gets done.
 - **Why limit Doing to three?** Your working memory holds about four things. Three in Doing leaves a slot for the interruption that's coming.

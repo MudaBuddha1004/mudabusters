@@ -53,10 +53,13 @@
   }
   function render() {
     const a = document.activeElement, id = a && a.id, s = a && a.selectionStart, e = a && a.selectionEnd;
+    const key = d => { const m = d.querySelector('summary'); return m ? m.textContent : ''; };
+    const open = new Set(Array.from(root.querySelectorAll('details[open]')).map(key));
     const vals = comp.renderVals() || {};
     const frag = document.createDocumentFragment();
     tpl.content.childNodes.forEach(n => build(n, vals, frag));
     root.replaceChildren(frag);
+    if (open.size) root.querySelectorAll('details').forEach(d => { if (open.has(key(d))) d.open = true; });
     if (id) { const n = document.getElementById(id); if (n) { n.focus(); try { if (s != null) n.setSelectionRange(s, e); } catch (x) {} } }
   }
   render();
