@@ -73,4 +73,5 @@
   document.addEventListener('click', ev => { const a = ev.target.closest && ev.target.closest('.bmap a'); if (!a) return;
     try { sessionStorage.setItem('mb-map', String(document.querySelector('.bmap').getBoundingClientRect().top)); } catch (e) {} }, true);
   try { const c = document.querySelector('.btab[aria-current]'); if (c) { const w = c.parentElement; w.scrollLeft = c.offsetLeft - w.offsetLeft - 24; } } catch (e) {}
+  try { if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {}); } catch (e) {}
 })();
