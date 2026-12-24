@@ -8,6 +8,8 @@
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
 - [Food and Your Brain: Hunger, Water, Coffee and Focus](https://mudabusters.com/food-and-your-brain.html): How food, water and coffee change your focus and mood, with easy ideas for the truck, the office and school. Plain English with real research.
+- [Vagus Nerve: How to Calm Down in One Minute](https://mudabusters.com/vagus-nerve.html): What the vagus nerve does and how to use it. A free one-minute breathing guide, plus which calming tricks have research behind them and which don't.
+- [PTSD Help for Veterans: Calm Skills and Who to Call](https://mudabusters.com/for-veterans.html): Plain-English help for veterans with PTSD and the people around them. Crisis line, treatments that work, free VA apps and skills for a hard moment.
 - [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
 - [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that hold up under stress.
 - [Amygdala: Your Brain's Smoke Alarm at Work](https://mudabusters.com/amygdala.html): What the amygdala does when you're stressed or angry at work, with plain examples and simple ways to keep a clear head.
@@ -27,8 +29,17 @@
 
 ## Quick answers
 
+- **What does the vagus nerve do?** It carries messages between your brain and your heart, lungs and gut. It also helps slow your heart, so people call it the body's brake pedal.
+- **What's the fastest way to calm down?** Breathe out longer than you breathe in. Try in for 4 counts and out for 6 for one minute. It has more research behind it than the pressure point tricks.
+- **Does pinching your nose or pressing above your lip activate the vagus nerve?** I couldn't find a good study showing that. They can still work as a reminder to stop and breathe, and the breath is the part with evidence.
+- **How often should I practice?** Once a day when you're calm is a good start. It's easier to use a skill under stress if you've practiced it before.
+- **How do I reach the Veterans Crisis Line?** Dial 988, then press 1. You can also text 838255 or chat at veteranscrisisline.net. It's free, open 24/7 and you don't need to be enrolled in VA care.
+- **What treatments work best for PTSD?** The 2023 VA and Defense Department guideline recommends Prolonged Exposure, Cognitive Processing Therapy and EMDR. A trained therapist can help you pick one.
+- **Can vagus nerve exercises cure PTSD?** No. Slow breathing can help you get through a hard moment. A small 2025 study of an implanted vagus nerve stimulator used with therapy was promising, but it had only nine people and it isn't the same as a breathing exercise.
+- **What if I'm not sure it's PTSD?** You don't need a label to ask for help. Start with the free PTSD Coach app or call a Vet Center at 877-927-8387.
 - **What foods are good for your brain?** The MIND diet points to leafy greens, berries, nuts, beans, whole grains, fish and olive oil. People who eat this way tend to keep their thinking skills longer, though a three-year trial did not find a clear difference.
 - **Why do I get so irritable when I skip lunch?** Hunger and a short fuse go together. In one study that followed people for three weeks, they reported more anger and irritability when they were hungrier (Swami et al., 2022).
+- **What are phytonutrients?** They're natural compounds that plants make. They give many foods their color, smell and bite. Eating a mix of colorful plants is the easy way to get them.
 - **How late can I drink coffee?** Try stopping at least six hours before bed. In one small study, a large dose of caffeine six hours before bed still cut sleep by more than an hour (Drake et al., 2013).
 - **What are the 7 mudas?** Waiting, extra trips, extra motion, too much stuff, making too much too soon, doing more than needed and fixing mistakes. Taiichi Ohno named them at Toyota. Lean books call them waiting, transportation, motion, inventory, overproduction, over-processing and defects.
 - **What is a Gemba walk?** A Gemba walk means going to where the work happens, watching it and asking the people who do it what gets in their way. You look for problems in the process, not in the person.
