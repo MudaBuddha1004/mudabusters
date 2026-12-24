@@ -25,13 +25,17 @@
 - [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner for your day or a Scrum Master for your board.
 - [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
 - [Recommended Readings on Lean, Focus and the Brain](https://mudabusters.com/books.html): Book picks on focus, habits, leading change, emotional intelligence, Lean and Agile, with where to start.
+- [The Research: Every Source We Use](https://mudabusters.com/research.html): Every source behind the site, with a link to each paper, what it found and what it can't tell you.
 - [5S printables PDF](https://mudabusters.com/5s-printables.pdf): Red tags, weekly 5S audit scorecard and photo log, ready to print.
 
 ## Quick answers
 
+- **Where does the research come from?** Papers in peer-reviewed journals and one government clinical guideline. Popular books are on the Recommended readings page, and they don't count as evidence here.
+- **Can I use this instead of seeing a doctor?** No. It's general information. Talk to a doctor or a therapist about your own health.
+- **What if two experts disagree?** I list both sides and label them Scientific debate so you can read each one.
 - **What does the vagus nerve do?** It carries messages between your brain and your heart, lungs and gut. It also helps slow your heart, so people call it the body's brake pedal.
 - **What's the fastest way to calm down?** Breathe out longer than you breathe in. Try in for 4 counts and out for 6 for one minute. It has more research behind it than the pressure point tricks.
-- **Does pinching your nose or pressing above your lip activate the vagus nerve?** I couldn't find a good study showing that. They can still work as a reminder to stop and breathe, and the breath is the part with evidence.
+- **Does pressing above your lip activate the vagus nerve?** I couldn't find a good study showing that. It can still work as a reminder to stop and breathe, and the breath is the part with evidence.
 - **How often should I practice?** Once a day when you're calm is a good start. It's easier to use a skill under stress if you've practiced it before.
 - **How do I reach the Veterans Crisis Line?** Dial 988, then press 1. You can also text 838255 or chat at veteranscrisisline.net. It's free, open 24/7 and you don't need to be enrolled in VA care.
 - **What treatments work best for PTSD?** The 2023 VA and Defense Department guideline recommends Prolonged Exposure, Cognitive Processing Therapy and EMDR. A trained therapist can help you pick one.
@@ -39,9 +43,9 @@
 - **What if I'm not sure it's PTSD?** You don't need a label to ask for help. Start with the free PTSD Coach app or call a Vet Center at 877-927-8387.
 - **What foods are good for your brain?** The MIND diet points to leafy greens, berries, nuts, beans, whole grains, fish and olive oil. People who eat this way tend to keep their thinking skills longer, though a three-year trial did not find a clear difference.
 - **Why do I get so irritable when I skip lunch?** Hunger and a short fuse go together. In one study that followed people for three weeks, they reported more anger and irritability when they were hungrier (Swami et al., 2022).
-- **What are phytonutrients?** They're natural compounds that plants make. They give many foods their color, smell and bite. Eating a mix of colorful plants is the easy way to get them.
+- **What are phytonutrients?** They're natural compounds that plants make. They give many foods their color, smell and bite. Leafy greens and berries are easy ways to get them.
 - **How late can I drink coffee?** Try stopping at least six hours before bed. In one small study, a large dose of caffeine six hours before bed still cut sleep by more than an hour (Drake et al., 2013).
-- **What are the 7 mudas?** Waiting, extra trips, extra motion, too much stuff, making too much too soon, doing more than needed and fixing mistakes. Taiichi Ohno named them at Toyota. Lean books call them waiting, transportation, motion, inventory, overproduction, over-processing and defects.
+- **What are the 7 mudas?** Waiting, extra trips, extra motion, too much stuff, making too much too soon, doing more than needed and fixing mistakes. Taiichi Ohno named them at Toyota (Thürer et al., 2016). Lean books call them waiting, transportation, motion, inventory, overproduction, over-processing and defects.
 - **What is a Gemba walk?** A Gemba walk means going to where the work happens, watching it and asking the people who do it what gets in their way. You look for problems in the process, not in the person.
 - **How often should an owner do a Gemba walk?** Start with twenty minutes once a week on one job. Going often matters more than going long, because the crew gets used to you asking and starts telling you more.
 - **Are there 7 or 8 wastes?** The original list has seven. Many Lean teams add an eighth, which is people's ideas and skills going unused.
@@ -58,15 +62,15 @@
 - **Why can't I sleep after a stressful stretch at work?** Long stress can keep your body's alarm system switched on. Regular wind-down time and protecting your sleep help it settle. See a doctor if it lasts.
 - **What does the thalamus do?** It relays most of what you see and hear to the rest of the brain and, with the front of the brain, helps decide what gets your attention.
 - **How do I focus with so many distractions?** Cut the distractions you control, give yourself one task at a time and check messages at set times instead of every time your phone buzzes.
-- **What do the basal ganglia do?** They take over anything you repeat often so it runs on autopilot. That frees up your thinking brain. Good and bad habits run here the same way.
-- **How long does it take to build a habit?** It varies a lot. In one study it took 66 days on average for a new habit to feel automatic, with a range from about 18 to 254 days (Lally et al., 2010).
+- **What do the basal ganglia do?** They help turn things you repeat often into habits that run on autopilot. That frees up your thinking brain. Good and bad habits run here the same way.
+- **How long does it take to build a habit?** It varies a lot. A 2024 review found typical times of about two months, but people ranged from 4 days to 335 (Singh et al., 2024).
 - **What does the amygdala do?** It scans for threats and can start a stress response before your thinking brain gets the message. That's why you can snap at someone before you decide to.
 - **What are fight, flight, freeze and submit?** They are the body's automatic moves when something feels like a threat. You push back, get away, go blank or give in to make it stop. Logic isn't online yet when they start, so slow down first and talk second. Some people call the last one fawn.
-- **How do I calm down fast at work?** Name the feeling, take a slow breath out and give yourself a few seconds before you answer. Putting feelings into words helps calm the alarm (Lieberman et al., 2007).
+- **How do I calm down fast at work?** Name the feeling, take a slow breath out and give yourself a few seconds before you answer. Putting feelings into words can take the edge off them (Torre & Lieberman, 2018).
 - **What does the hippocampus do?** It helps turn new experiences and facts into long-term memories. A lot of that filing happens while you sleep.
 - **How do I train new employees so it sticks?** Teach one skill at a time, come back to it a few days later and have them show you instead of rereading. Spaced practice and quizzing beat one long session.
 - **What does dopamine do?** Dopamine signals when something goes better than expected, which teaches your brain what to repeat. It drives motivation and distraction alike.
-- **How do I keep a team motivated?** Make progress visible and break big jobs into small wins. Seeing steady progress on meaningful work is one of the strongest motivators at work (Amabile and Kramer, 2011).
+- **How do I keep a team motivated?** Make progress visible and break big jobs into small wins. Then say so out loud when something gets done.
 - **What does muda mean?** Muda (moo-dah) is the Japanese word Lean uses for waste. It means any work that adds no value for the customer, like hunting for tools or redoing a job.
 - **Who is mudabusters for?** Owners and managers of teams from 5 to 50 people, and leaders rolling out a change who want it to stick.
 - **Are the tools really free?** Yes. There's no sign-up and no paywall. Use them and share them with your crew.
@@ -76,9 +80,9 @@
 - **What goes on a red tag?** The item, where you found it, who tagged it and when, why it was tagged, what to do with it and a decide-by date 30 days out.
 - **How do you score a 5S audit?** Rate ten statements from 0 to 4, two for each S. 0 means not started and 4 means it's just how you work. The total is out of 40. Score the same area every week.
 - **Is there a free printable 5S checklist?** Yes. The PDF on this page has everything you need to print, from red tags to the weekly scorecard. It's free with no sign-up.
-- **How many things can you hold in your head at once?** Most adults can actively hold about four chunks at a time (Cowan, 2001). The old "seven, plus or minus two" came from tests that let people group items together.
-- **Why does multitasking wear you out?** Every switch costs time while your brain reloads the rules of the new task. Part of your attention also stays stuck on the last one. Researchers call that attention residue.
-- **How do I stop thinking about unfinished tasks?** Write down a specific plan for the task, not just the task. A concrete plan quiets the mental pull (Masicampo and Baumeister, 2011).
+- **How many things can you hold in your head at once?** Most young adults can hold about three to five chunks at a time, so four is a good rule of thumb (Cowan, 2010). The old "seven, plus or minus two" came from tests that let people group items together.
+- **Why does multitasking wear you out?** Every switch costs time while your brain reloads the rules of the new task. If you left the last one in a rush, part of your attention can stay behind. Researchers call that attention residue.
+- **How do I stop thinking about unfinished tasks?** Write down a specific plan for the task, not just the task. A concrete plan quiets the mental pull (Masicampo & Baumeister, 2011).
 - **How many tasks should I work on at once?** Keep it to three or fewer in progress. That leaves room for the interruption that's coming.
 - **How do I use AI to plan my day?** Paste the instructions on this page into a new AI chat. Then talk through what's on your mind and say "next" to move on. The AI sorts it into a short plan you can actually hold.
 - **Which AI app should I use?** Any general AI chat app works, and most have a free version. Use the one you already have.
