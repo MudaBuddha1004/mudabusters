@@ -9,7 +9,7 @@
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
 - [Your Body at Work: Calm, Food and Help for Veterans](https://mudabusters.com/your-body-at-work.html): Free, plain-English help for the body behind the work: a one-minute breathing guide, food and your brain, and a page for veterans.
 - [Food and Your Brain: Hunger, Water, Coffee and Focus](https://mudabusters.com/food-and-your-brain.html): How food, water and coffee change your focus and mood, with easy ideas for the truck, the office and school. Plain English with real research.
-- [Vagus Nerve: How to Calm Down in One Minute](https://mudabusters.com/vagus-nerve.html): What the vagus nerve does and how to use it. A free one-minute breathing guide, plus which calming tricks have research behind them and which don't.
+- [Vagus System: How to Calm Down in One Minute](https://mudabusters.com/vagus-nerve.html): What your vagus system does and how to use it. A free one-minute breathing guide, plus which calming tricks have research behind them and which don't.
 - [PTSD Help for Veterans: Calm Skills and Who to Call](https://mudabusters.com/for-veterans.html): Plain-English help for veterans with PTSD and the people around them. Crisis line, treatments that work, free VA apps and skills for a hard moment.
 - [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
 - [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that hold up under stress.
@@ -36,9 +36,10 @@
 - **Where does the research come from?** Papers in peer-reviewed journals and one government clinical guideline. Popular books are on the Recommended readings page, and they don't count as evidence here.
 - **Can I use this instead of seeing a doctor?** No. It's general information. Talk to a doctor or a therapist about your own health.
 - **What if two experts disagree?** I list both sides and label them Scientific debate so you can read each one.
-- **What does the vagus nerve do?** It carries messages between your brain and your heart, lungs and gut. It also helps slow your heart, so people call it the body's brake pedal.
+- **What is the vagus system?** It's the vagus nerve and its branches. It carries messages between your brain and your heart, lungs and gut. It also helps slow your heart, so people call it the body's brake pedal.
 - **What's the fastest way to calm down?** Breathe out longer than you breathe in. Try in for 4 counts and out for 6 for one minute. It has more research behind it than the pressure point tricks.
 - **Does pressing above your lip activate the vagus nerve?** I couldn't find a good study showing that. It can still work as a reminder to stop and breathe, and the breath is the part with evidence.
+- **Is polyvagal theory proven?** No. Stephen Porges's theory is popular with therapists, but in 2026 a group of 39 experts said its main biology claims don't fit the evidence (Grossman et al., 2026). Porges disagrees with them (Porges, 2026).
 - **How often should I practice?** Once a day when you're calm is a good start. It's easier to use a skill under stress if you've practiced it before.
 - **How do I reach the Veterans Crisis Line?** Dial 988, then press 1. You can also text 838255 or chat at veteranscrisisline.net. It's free, open 24/7 and you don't need to be enrolled in VA care.
 - **What treatments work best for PTSD?** The 2023 VA and Defense Department guideline recommends Prolonged Exposure, Cognitive Processing Therapy and EMDR. A trained therapist can help you pick one.
