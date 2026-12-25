@@ -12,7 +12,7 @@
 - [Vagus Nerve: How to Calm Down in One Minute](https://mudabusters.com/vagus-nerve.html): What your vagus nerve does and how to use it. A free one-minute breathing guide, plus which calming tricks have research behind them and which don't.
 - [PTSD Help for Veterans: Calm Skills and Who to Call](https://mudabusters.com/for-veterans.html): Plain-English help for veterans with PTSD and the people around them. Crisis line, treatments that work, free VA apps and skills for a hard moment.
 - [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
-- [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that hold up under stress.
+- [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that stick.
 - [Amygdala: Your Brain's Smoke Alarm at Work](https://mudabusters.com/amygdala.html): What the amygdala does when you're stressed or angry at work, with plain examples and simple ways to keep a clear head.
 - [Hippocampus: How Memory Works for Training and Learning](https://mudabusters.com/hippocampus.html): How the hippocampus files memories, why sleep matters, and how to train new people so it sticks. Plain English with real examples.
 - [Dopamine and the Reward System at Work](https://mudabusters.com/reward-system.html): How dopamine drives motivation and distraction, and how to use small wins and visible progress to keep a team moving.
@@ -25,7 +25,7 @@
 - [Emotional Intelligence at Work: Leading Through Change](https://mudabusters.com/emotions-at-work.html): Name it to tame it, make it safe to speak up, and roll out one change at a time. Brain-based tips for leaders and crews.
 - [Use AI to Plan Your Day: Free Copy-and-Paste Prompt](https://mudabusters.com/ai-thinking-partner.html): Free copy-and-paste instructions that turn any AI chat into a thinking partner for your day or a Scrum Master for your board.
 - [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
-- [Recommended Readings on Lean, Focus and the Brain](https://mudabusters.com/books.html): Book picks on focus, habits, leading change, emotional intelligence, Lean and Agile, with where to start.
+- [Recommended Readings on Lean, Focus and the Brain](https://mudabusters.com/books.html): Book picks on focus, habits, courage, leading change, emotional intelligence, Lean and Agile, with where to start.
 - [The Research: Every Source We Use](https://mudabusters.com/research.html): Every source behind the site, with a link to each paper, what it found and what it can't tell you.
 - [5S printables PDF](https://mudabusters.com/5s-printables.pdf): Red tags, weekly 5S audit scorecard and photo log, ready to print.
 
