@@ -21,3 +21,6 @@
 
 /sw.js
   Cache-Control: no-cache
+
+/files/*
+  Cache-Control: public, max-age=3600
