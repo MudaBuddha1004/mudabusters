@@ -7,8 +7,7 @@
 - [Free Lean and Focus Tools](https://mudabusters.com/tools.html): Free tools to find waste, clean up a work area, run a simple board and clear your head. No sign-up.
 - [Start Here: Find the Right Free Lean Tool](https://mudabusters.com/start-here.html): Three quick taps tell you which free tool to open first, based on your work and what's bugging you. Or take the operations coach with you.
 - [Sleep: Plan Tonight and Feel Better Tomorrow](https://mudabusters.com/sleep.html): A free sleep planner that works backward from your alarm, plus what the research says about naps, screens, alcohol, night shifts and insomnia.
-- [Neurodivergence at Work: ADHD, Autism, Dyslexia and What Helps](https://mudabusters.com/neurodivergence.html): What neurodivergent means, why a spectrum isn't a line, and small changes that help at work, home and school. Plain English with real research.
-- [Biofeedback and Neurofeedback: What Works](https://mudabusters.com/biofeedback.html): Try a two-minute pulse check, then see what the research says about biofeedback for stress and neurofeedback for PTSD and ADHD.
+- [Biofeedback: Check Your Pulse and Watch Yourself Calm Down](https://mudabusters.com/biofeedback.html): Try a free two-minute pulse check, then see what the research says about biofeedback for stress.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
 - [Your Body at Work: Calm, Food and Help for Veterans](https://mudabusters.com/your-body-at-work.html): Free, plain-English help for the body behind the work: a one-minute breathing guide, food and your brain, and a page for veterans.
@@ -40,11 +39,7 @@
 - **What should I do if I can't fall asleep?** Get up and do something quiet in dim light until you feel sleepy. Lying there trying harder usually backfires.
 - **What is CBT-I?** It stands for cognitive behavioral therapy for insomnia. A trained person helps you change the habits and thoughts that keep you awake. It's the treatment sleep doctors recommend most strongly without medicine.
 - **Can I catch up on the weekend?** Sleeping in can help you feel better. Two late mornings probably won't undo weeks of short nights, though, so work on the weeknights too.
-- **What does neurodivergent mean?** It means a brain that works differently from what most people expect. ADHD, autism, dyslexia and developmental coordination disorder are often included.
-- **What does being on the spectrum mean?** It usually means someone is autistic. It isn't a scale from mild to severe. Each person has their own mix of strengths and hard parts.
-- **Should I tell my boss?** That's up to you. You can ask for a change, like written steps or a quieter spot, and see how it goes. In the US, the Job Accommodation Network gives free advice about your options.
 - **What is biofeedback?** A sensor shows you something your body does, like your heart rate or how tight a muscle is, while you practice changing it.
-- **Does neurofeedback work for ADHD?** The best evidence so far says it doesn't help much. A 2025 review of 38 trials found no meaningful benefit when the raters probably didn't know who got it.
 - **Do I need a device?** No. You can count your own pulse and breathe slowly for free. If you want to try a clinic, ask what the evidence is for the problem you have.
 - **Where should I start?** If you feel wound up, take the one-minute breathing guide. If you skipped a meal, start with food. If you're a veteran or you love one, go to that page.
 - **Why does a Lean site talk about bodies?** Because people do the work. A hungry, worn-out crew struggles with any system, no matter how good it is.
