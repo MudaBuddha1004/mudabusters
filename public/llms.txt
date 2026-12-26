@@ -7,6 +7,7 @@
 - [Free Lean and Focus Tools](https://mudabusters.com/tools.html): Free tools to find waste, clean up a work area, run a simple board and clear your head. No sign-up.
 - [Start Here: Find the Right Free Lean Tool](https://mudabusters.com/start-here.html): Three quick taps tell you which free tool to open first, based on your work and what's bugging you. Or take the operations coach with you.
 - [Sleep: Plan Tonight and Feel Better Tomorrow](https://mudabusters.com/sleep.html): A free sleep planner that works backward from your alarm, plus what the research says about naps, screens, alcohol, night shifts and insomnia.
+- [Why People Reach for Something: Weed, Alcohol, Pain and the Brain](https://mudabusters.com/why-people-reach.html): A no-blame look at why people turn to drugs or alcohol, what weed, alcohol, nicotine and opioids do in the brain, and where to get help.
 - [Neurodivergence at Work: ADHD, Autism, Dyslexia and What Helps](https://mudabusters.com/neurodivergence.html): What neurodivergent means, why a spectrum isn't a line, and small changes that help at work, home and school. Plain English with real research.
 - [Biofeedback and Neurofeedback: What Works](https://mudabusters.com/biofeedback.html): Try a two-minute pulse check, then see what the research says about biofeedback for stress and neurofeedback for PTSD and ADHD.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
@@ -36,6 +37,11 @@
 
 ## Quick answers
 
+- **Why do people use drugs or alcohol?** Usually to get relief from something, like pain, worry, poor sleep or loneliness. Some want to fit in or feel good. The need is almost always a fair one.
+- **What does weed do in the brain?** THC fits receptors that your brain's own chemicals use. Many of them sit in the memory area, so it's harder to form new memories while you're high.
+- **Does weed help with pain?** It may help a little. A 2025 review found that products with THC eased long-lasting pain slightly, with more dizziness and sleepiness. Mostly-CBD products may not help.
+- **Is it safe to quit on my own?** Not always. If you drink heavily every day or take benzos, stopping suddenly can cause seizures. Talk to a doctor first.
+- **Where can I get help?** In the US, call 1-800-662-4357. It's free, private and open 24/7, and families can call too. In a crisis, call or text 988. For an overdose, call 911.
 - **How much sleep do I need?** Most adults do best with seven hours or more on a regular basis. Some people need more, and so do teens.
 - **What should I do if I can't fall asleep?** Get up and do something quiet in dim light until you feel sleepy. Lying there trying harder usually backfires.
 - **What is CBT-I?** It stands for cognitive behavioral therapy for insomnia. A trained person helps you change the habits and thoughts that keep you awake. It's the treatment sleep doctors recommend most strongly without medicine.
