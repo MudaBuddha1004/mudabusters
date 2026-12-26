@@ -9,6 +9,7 @@
 - [Sleep: Plan Tonight and Feel Better Tomorrow](https://mudabusters.com/sleep.html): A free sleep planner that works backward from your alarm, plus what the research says about naps, screens, alcohol, night shifts and insomnia.
 - [Biofeedback: Check Your Pulse and Watch Yourself Calm Down](https://mudabusters.com/biofeedback.html): Try a free two-minute pulse check, then see what the research says about biofeedback for stress.
 - [Free Standard Work Templates and One-Page SOP Examples](https://mudabusters.com/standard-work.html): Download a one-page standard work template for Word, with six finished examples and an AI coach that interviews the person who knows the job. No sign-up.
+- [Free 5 Whys Template with Finished Examples](https://mudabusters.com/problem-solver.html): Download a one-page five whys template for Word, with six finished examples and an AI coach that keeps asking why. Find a cause you can fix. No sign-up.
 - [Free Daily Huddle Board Template and Agenda](https://mudabusters.com/daily-huddle.html): Download a huddle board for Excel or print it for the wall. It comes with a ten-minute agenda, a finished example and an AI coach. No sign-up.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
 - [Free 5S Checklist, Red Tags and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Download a 5S kit for your van, shop, office, kitchen or garage. Checklist, weekly scorecard, red tags and an AI coach. Excel or print. No sign-up.
@@ -37,6 +38,11 @@
 
 ## Quick answers
 
+- **What are the five whys?** You start with a problem and ask why it happens. Then you ask why about that answer, and you keep going until you reach something you can fix. Five is a guide, so stop sooner or keep going if you need to.
+- **What makes a good problem to start with?** Pick one that's small, that happens often and that you can count. Nine extra trips last week is a good one. Bad communication is too big.
+- **What if there's more than one cause?** There usually is. Write the second one down, count which one shows up most and work on that one first.
+- **How do I keep it from turning into blame?** Ask what made it easy to get wrong. If a new person would make the same mistake, the cause is in the process.
+- **How is this different from an A3?** It's a short version of one. You get the problem, the cause, the test and the check on one page.
 - **What is standard work?** It's the best way your team knows to do a job today, written down so anyone can follow it. It lists the steps in order, what to watch for, why it matters and about how long it takes.
 - **What's the difference between standard work and an SOP?** An SOP is often a long document for the files. Standard work fits on one page and hangs where the job happens. The people who do the job write it and change it.
 - **How many steps should a checklist have?** Try for five to nine. If you need more than that, see if it's really two jobs.
