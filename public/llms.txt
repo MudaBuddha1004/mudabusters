@@ -8,6 +8,8 @@
 - [Start Here: Find the Right Free Lean Tool](https://mudabusters.com/start-here.html): Three quick taps tell you which free tool to open first, based on your work and what's bugging you. Or take the operations coach with you.
 - [Sleep: Plan Tonight and Feel Better Tomorrow](https://mudabusters.com/sleep.html): A free sleep planner that works backward from your alarm, plus what the research says about naps, screens, alcohol, night shifts and insomnia.
 - [Biofeedback: Check Your Pulse and Watch Yourself Calm Down](https://mudabusters.com/biofeedback.html): Try a free two-minute pulse check, then see what the research says about biofeedback for stress.
+- [Free Standard Work Template and One-Page SOP Builder](https://mudabusters.com/standard-work.html): Turn what's in one person's head into a one-page checklist. Fill it in on your phone, download it for Word, print it or let an AI coach draft it. No sign-up.
+- [Free Daily Huddle Board, Agenda and Timer](https://mudabusters.com/daily-huddle.html): Run a 10-minute stand-up with a ready agenda, a timer and a printable huddle board. Download it for Excel and make it yours. No sign-up.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
 - [Your Body at Work: Calm, Food and Help for Veterans](https://mudabusters.com/your-body-at-work.html): Free, plain-English help for the body behind the work: a one-minute breathing guide, food and your brain, and a page for veterans.
@@ -35,6 +37,16 @@
 
 ## Quick answers
 
+- **What is standard work?** It's the best way your team knows to do a job today, written down so anyone can follow it. It lists the steps in order, what to watch for, why it matters and about how long it takes.
+- **What's the difference between standard work and an SOP?** An SOP is often a long document for the files. Standard work fits on one page and hangs where the job happens. The people who do the job write it and change it.
+- **How many steps should a checklist have?** Try for five to nine. If you need more than that, see if it's really two jobs.
+- **What job should I write down first?** Pick one that people ask about every week, or one that only one person knows how to do.
+- **Is my page private?** It stays on this device. Nothing comes to us. If you copy a link for the crew, the page is inside the link, so anyone who has it can read it.
+- **What is a daily huddle?** A short stand-up meeting at the start of the day. The team shares good news, today's plan and what's in the way, and then goes to work.
+- **How long should a huddle be?** About ten minutes. If it runs past 15, people are probably solving problems in the circle. Write those down and let two people stay after.
+- **What should we talk about?** Good news, who is doing what today, one to three numbers, what's in the way and one small fix. You can change the questions on this page.
+- **What if nobody talks?** Ask something they can't answer with "I'm good." Try "What could slow you down today?" Then wait. When someone does speak up, thank them.
+- **Does it save what I type?** Yes, on this device only. Clearing your browser data erases it, so download a copy now and then.
 - **How much sleep do I need?** Most adults do best with seven hours or more on a regular basis. Some people need more, and so do teens.
 - **What should I do if I can't fall asleep?** Get up and do something quiet in dim light until you feel sleepy. Lying there trying harder usually backfires.
 - **What is CBT-I?** It stands for cognitive behavioral therapy for insomnia. A trained person helps you change the habits and thoughts that keep you awake. It's the treatment sleep doctors recommend most strongly without medicine.

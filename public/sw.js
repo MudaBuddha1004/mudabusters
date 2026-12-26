@@ -1,6 +1,6 @@
 /* mudabusters offline helper: always tries the network first, and uses the saved copy only with no signal. */
 const C = 'mb-1';
-const CORE = ['/build-your-board.html', '/waste-walk.html', '/muda.js', '/fonts/permanent-marker.woff2'];
+const CORE = ['/build-your-board.html', '/waste-walk.html', '/standard-work.html', '/daily-huddle.html', '/lean.js', '/standard.js', '/huddle.js', '/muda.js', '/fonts/permanent-marker.woff2'];
 const key = (u) => { const p = new URL(u, self.location.origin).pathname.replace(/\.html$/, ''); return self.location.origin + (p === '/' ? '/index' : p); };
 const clean = async (r) => new Response(await r.blob(), { status: 200, headers: r.headers });
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(C).then((c) => Promise.all(CORE.map(async (u) => { try { const r = await fetch(u); if (r.ok) await c.put(key(u), await clean(r)); } catch (x) {} })))); });
