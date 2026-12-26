@@ -8,16 +8,17 @@
 - [Start Here: What Brings You Here Today?](https://mudabusters.com/start-here.html): Say what's going on in your own words and get one good first step for your brain, your body or your workday. Free, with no sign-up.
 - [Sleep: Plan Tonight and Feel Better Tomorrow](https://mudabusters.com/sleep.html): A free sleep planner that works backward from your alarm, plus what the research says about naps, screens, alcohol, night shifts and insomnia.
 - [Biofeedback: Check Your Pulse and Watch Yourself Calm Down](https://mudabusters.com/biofeedback.html): Try a free two-minute pulse check, then see what the research says about biofeedback for stress.
-- [Free Standard Work Templates and One-Page SOP Examples](https://mudabusters.com/standard-work.html): Download a one-page standard work template for Word, with six finished examples and an AI coach that interviews the person who knows the job. No sign-up.
-- [Free 5 Whys Template with Finished Examples](https://mudabusters.com/problem-solver.html): Download a one-page five whys template for Word, with six finished examples and an AI coach that keeps asking why. Find a cause you can fix. No sign-up.
-- [Free Process Map Template for Excel with Examples](https://mudabusters.com/process-map.html): Download a one-page process map for Excel that adds up work time and waiting time, with six finished examples and an AI coach. Find the longest wait. No sign-up.
-- [Free Kaizen Idea Board Template for Excel and Print](https://mudabusters.com/idea-board.html): Print a kaizen idea board and idea slips, or track ideas in Excel. Six finished examples and an AI coach that helps you say no kindly. No sign-up.
+- [Free Standard Work Templates and One-Page SOP Examples](https://mudabusters.com/standard-work.html): Download a one-page standard work template for Word, with finished examples and an AI coach that interviews the person who knows the job. No sign-up.
+- [Free 5 Whys Template with Finished Examples](https://mudabusters.com/problem-solver.html): Download a one-page five whys template for Word, with finished examples and an AI coach that keeps asking why. Find a cause you can fix. No sign-up.
+- [Free Process Map Template for Excel with Examples](https://mudabusters.com/process-map.html): Download a one-page process map for Excel that adds up work time and waiting time, with finished examples and an AI coach. Find the longest wait. No sign-up.
+- [Free Kaizen Idea Board Template for Excel and Print](https://mudabusters.com/idea-board.html): Print a kaizen idea board and idea slips, or track ideas in Excel. Finished examples and an AI coach that helps you say no kindly. No sign-up.
 - [Free Daily Huddle Board Template and Agenda](https://mudabusters.com/daily-huddle.html): Download a huddle board for Excel or print it for the wall. It comes with a ten-minute agenda, a finished example and an AI coach. No sign-up.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Sheet](https://mudabusters.com/waste-walk.html): Learn the 7 wastes in plain English and print a Gemba walk sheet for trades, shops, restaurants, offices or schools. Finished examples and an AI coach. No sign-up.
 - [Free 5S Checklist, Red Tags and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Download a 5S kit for your van, shop, office, kitchen or garage. Checklist, weekly scorecard, red tags and an AI coach. Excel or print. No sign-up.
 - [Your Body at Work: Calm, Food and Help for Veterans](https://mudabusters.com/your-body-at-work.html): Free, plain-English help for the body behind the work: a one-minute breathing guide, food and your brain, and a page for veterans.
 - [Food and Your Brain: Hunger, Water, Coffee and Focus](https://mudabusters.com/food-and-your-brain.html): How food, water and coffee change your focus and mood, with easy ideas for the truck, the office and school. Plain English with real research.
 - [Vagus Nerve: How to Calm Down in One Minute](https://mudabusters.com/vagus-nerve.html): What your vagus nerve does and how to use it. A free one-minute breathing guide, plus which calming tricks have research behind them and which don't.
+- [Free Lean Tools for HR, Social Work and Care Teams](https://mudabusters.com/hr-and-care-teams.html): Free tools with finished examples for HR, social workers, case managers and clinics. Late notes, new hires who quit, warm handoffs and words for hard talks.
 - [PTSD Help for Veterans: Calm Skills and Who to Call](https://mudabusters.com/for-veterans.html): Plain-English help for veterans with PTSD and the people around them. Crisis line, treatments that work, free VA apps and skills for a hard moment.
 - [How Many Things Can You Remember at Once?](https://mudabusters.com/4-slot-brain.html): Your brain holds about four things at once. Research-backed tips to set up your board and your day around that limit.
 - [Basal Ganglia: How Habits Run on Autopilot](https://mudabusters.com/basal-ganglia.html): What the basal ganglia do, in plain English, with examples from work, home and school, and how to build habits that stick.
@@ -40,6 +41,9 @@
 
 ## Quick answers
 
+- **Does Lean work in human services?** It can, if the time you save goes back to people and staff pick the fixes. It can also go wrong. One study of a county welfare agency found more stress and worse service after a redesign.
+- **What is secondary traumatic stress?** It's stress that can build up from hearing about other people's trauma. It can look a lot like post-traumatic stress. If it's been going on for weeks, talk to a therapist or your doctor.
+- **Can I put client information in these tools?** No. Leave out names, case details and health information, and don't paste them into an AI chat. Follow your agency's rules.
 - **What is a kaizen board?** It's a place where a team writes down small ideas, tries a few and shows what happened. It can be paper on a wall or a sheet in Excel.
 - **What does kaizen mean?** Kaizen (KY-zen) is the Japanese word Lean uses for making things better a little at a time, with ideas from the people who do the work.
 - **How is this better than a suggestion box?** Nobody can see inside a box. On a board, everyone sees the idea, the answer and what happened next.

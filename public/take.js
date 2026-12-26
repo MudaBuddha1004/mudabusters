@@ -9,4 +9,7 @@
     try { await navigator.clipboard.writeText(text); b.textContent = 'Copied! Paste it into a new chat'; st.textContent = 'Copied.'; } catch (x) { b.textContent = 'Couldn\u2019t copy'; st.textContent = 'Open the instructions below and copy them by hand.'; r.querySelector('details').open = true; }
     setTimeout(() => { b.textContent = 'Copy the coach'; }, 3500);
   });
+  /* a link like #ex-new-hires-leave-early opens that example */
+  const want = () => { const h = location.hash; if (h.indexOf('#ex-')) return; const b = [...document.querySelectorAll('.take [data-pick]')].find((x) => '#ex-' + x.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') === h); if (!b) return; const r = b.closest('.take'); pick(r, b.dataset.pick); requestAnimationFrame(() => r.scrollIntoView({ block: 'start' })); };
+  want(); addEventListener('hashchange', want);
 })();
