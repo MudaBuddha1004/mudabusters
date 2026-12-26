@@ -10,6 +10,7 @@
 - [Biofeedback: Check Your Pulse and Watch Yourself Calm Down](https://mudabusters.com/biofeedback.html): Try a free two-minute pulse check, then see what the research says about biofeedback for stress.
 - [Free Standard Work Templates and One-Page SOP Examples](https://mudabusters.com/standard-work.html): Download a one-page standard work template for Word, with six finished examples and an AI coach that interviews the person who knows the job. No sign-up.
 - [Free 5 Whys Template with Finished Examples](https://mudabusters.com/problem-solver.html): Download a one-page five whys template for Word, with six finished examples and an AI coach that keeps asking why. Find a cause you can fix. No sign-up.
+- [Free Process Map Template for Excel with Examples](https://mudabusters.com/process-map.html): Download a one-page process map for Excel that adds up work time and waiting time, with six finished examples and an AI coach. Find the longest wait. No sign-up.
 - [Free Daily Huddle Board Template and Agenda](https://mudabusters.com/daily-huddle.html): Download a huddle board for Excel or print it for the wall. It comes with a ten-minute agenda, a finished example and an AI coach. No sign-up.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Sheet](https://mudabusters.com/waste-walk.html): Learn the 7 wastes in plain English and print a Gemba walk sheet for trades, shops, restaurants, offices or schools. Finished examples and an AI coach. No sign-up.
 - [Free 5S Checklist, Red Tags and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Download a 5S kit for your van, shop, office, kitchen or garage. Checklist, weekly scorecard, red tags and an AI coach. Excel or print. No sign-up.
@@ -38,6 +39,11 @@
 
 ## Quick answers
 
+- **What is a process map?** It's a list of every step in one job, who does it, how long it takes and how long it sits before the next step. It shows you where the time really goes.
+- **How is this different from a flowchart?** A flowchart shows the steps. This one adds the time, and the time is where you'll find the problem.
+- **How is it different from a value stream map?** It's a simple version of one. You get the steps, the work time, the waiting and the total, without any symbols to learn.
+- **What job should I map first?** Pick one that customers complain about or that people keep asking about. Quotes, invoices and new hires are good ones.
+- **How long does it take to make one?** Plan on about twenty minutes with the people who do the job. If it runs past 12 steps, see if it's really two jobs.
 - **What are the five whys?** You start with a problem and ask why it happens. Then you ask why about that answer, and you keep going until you reach something you can fix. Five is a guide, so stop sooner or keep going if you need to.
 - **What makes a good problem to start with?** Pick one that's small, that happens often and that you can count. Nine extra trips last week is a good one. Bad communication is too big.
 - **What if there's more than one cause?** There usually is. Write the second one down, count which one shows up most and work on that one first.
