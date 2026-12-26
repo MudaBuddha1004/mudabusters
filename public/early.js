@@ -1,0 +1,3 @@
+/* Runs first: calm view stays on between pages, and old links to parts of the home page still land in the right place. */
+try { if (localStorage.getItem('mb-calm') === '1') document.documentElement.classList.add('calm'); } catch (e) {}
+(function () { if (!/^\/(index(\.html)?)?$/.test(location.pathname)) return; const m = { '#library': '/tools', '#about': '/about', '#track': '/about#track', '#contact': '/about#contact', '#goodshift': '/about#goodshift' }[location.hash]; if (m) { const [p, h] = m.split('#'); location.replace(p + location.search + (h ? '#' + h : '')); } else if (/[?&]topic=/.test(location.search)) location.replace('/about' + location.search + '#contact'); })();

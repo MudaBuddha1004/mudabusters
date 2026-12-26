@@ -1,10 +1,14 @@
 # mudabusters
 
-> Free Lean and focus tools for owners and managers of 5 to 50 person teams. Made by Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona. Everything is free with no sign-up. The name is one word, also written MudaBusters. It comes from muda, the Lean word for waste.
+> Free, research-backed help for your brain, your body and your workday, with Lean and focus tools for teams. Made by Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona. Everything is free with no sign-up. The name is one word, also written MudaBusters. It comes from muda, the Lean word for waste.
 
 ## Tools
 
+- [Free Lean and Focus Tools](https://mudabusters.com/tools.html): Free tools to find waste, clean up a work area, run a simple board and clear your head. No sign-up.
 - [Start Here: Find the Right Free Lean Tool](https://mudabusters.com/start-here.html): Three quick taps tell you which free tool to open first, based on your work and what's bugging you. Or take the operations coach with you.
+- [Neurodivergence at Work: ADHD, Autism, Dyslexia and What Helps](https://mudabusters.com/neurodivergence.html): What neurodivergent means, why a spectrum isn't a line, and small changes that help at work, home and school. Plain English with real research.
+- [Biofeedback and Neurofeedback: What Works](https://mudabusters.com/biofeedback.html): Try a two-minute pulse check, then see what the research says about biofeedback for stress and neurofeedback for PTSD and ADHD.
+- [Carry Less: a One-Minute Game](https://mudabusters.com/carry-less.html): A free one-minute game about finishing what you start. Pick up jobs, bring them to Done and don't carry too many.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Tool](https://mudabusters.com/waste-walk.html): Take a Gemba walk with your phone. Tap the 7 wastes as you see them, then text or email the list with a Scrum board that is ready to use.
 - [Free 5S Checklist, Red Tag Template and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Free printable 5S kit: the five steps, a 30-day rollout plan, red tag template, weekly 5S audit scorecard and photo log. No sign-up.
 - [Your Body at Work: Calm, Food and Help for Veterans](https://mudabusters.com/your-body-at-work.html): Free, plain-English help for the body behind the work: a one-minute breathing guide, food and your brain, and a page for veterans.
@@ -27,13 +31,20 @@
 - [Free Online Kanban Board for Your To-Do List](https://mudabusters.com/build-your-board.html): Free personal kanban board. Add sticky notes, keep 3 max in Doing, then email or text the board to yourself. No sign-up.
 - [Recommended Readings on Lean, Focus and the Brain](https://mudabusters.com/books.html): Book picks on focus, habits, courage, leading change, emotional intelligence, Lean and Agile, with where to start.
 - [The Research: Every Source We Use](https://mudabusters.com/research.html): Every source behind the site, with a link to each paper, what it found and what it can't tell you.
+- [About Jackson Walbridge](https://mudabusters.com/about.html): Who runs mudabusters, where he's worked and how to reach him.
 - [5S printables PDF](https://mudabusters.com/5s-printables.pdf): Red tags, weekly 5S audit scorecard and photo log, ready to print.
 
 ## Quick answers
 
+- **What does neurodivergent mean?** It means a brain that works differently from what most people expect. ADHD, autism, dyslexia and developmental coordination disorder are often included.
+- **What does being on the spectrum mean?** It usually means someone is autistic. It isn't a scale from mild to severe. Each person has their own mix of strengths and hard parts.
+- **Should I tell my boss?** That's up to you. You can ask for a change, like written steps or a quieter spot, and see how it goes. In the US, the Job Accommodation Network gives free advice about your options.
+- **What is biofeedback?** A sensor shows you something your body does, like your heart rate or how tight a muscle is, while you practice changing it.
+- **Does neurofeedback work for ADHD?** The best evidence so far says it doesn't help much. A 2025 review of 38 trials found no meaningful benefit when the raters probably didn't know who got it.
+- **Do I need a device?** No. You can count your own pulse and breathe slowly for free. If you want to try a clinic, ask what the evidence is for the problem you have.
 - **Where should I start?** If you feel wound up, take the one-minute breathing guide. If you skipped a meal, start with food. If you're a veteran or you love one, go to that page.
 - **Why does a Lean site talk about bodies?** Because people do the work. A hungry, worn-out crew struggles with any system, no matter how good it is.
-- **Where does the research come from?** Papers in peer-reviewed journals and one government clinical guideline. Popular books are on the Recommended readings page, and they don't count as evidence here.
+- **Where does the research come from?** Papers in peer-reviewed journals and two reports from government health agencies. Popular books are on the Recommended readings page, and they don't count as evidence here.
 - **Can I use this instead of seeing a doctor?** No. It's general information. Talk to a doctor or a therapist about your own health.
 - **What if two experts disagree?** I list both sides and label them Scientific debate so you can read each one.
 - **What does the vagus nerve do?** It carries messages between your brain and your heart, lungs and gut. It also helps slow your heart, so people call it the body's brake pedal.
@@ -77,8 +88,9 @@
 - **What does dopamine do?** Dopamine signals when something goes better than expected, which teaches your brain what to repeat. It drives motivation and distraction alike.
 - **How do I keep a team motivated?** Make progress visible and break big jobs into small wins. Then say so out loud when something gets done.
 - **What does muda mean?** Muda (moo-dah) is the Japanese word Lean uses for waste. It means any work that adds no value for the customer, like hunting for tools or redoing a job.
-- **Who is mudabusters for?** Owners and managers of teams from 5 to 50 people, and leaders rolling out a change who want it to stick.
+- **Who is mudabusters for?** Anyone who wants a better workday. The tools were built for owners, managers and crews. The brain and body pages are for everybody.
 - **Are the tools really free?** Yes. There's no sign-up and no paywall. Use them and share them with your crew.
+- **Is this alternative medicine?** No. The calm-down skills, food and biofeedback here go along with regular medical care. They don't replace it.
 - **Who runs mudabusters?** Jackson Walbridge, a Marine Corps veteran and Lean Black Belt in Flagstaff, Arizona.
 - **What is 5S?** 5S is a Lean method for organizing a workspace. The five steps are Sort, Set in order, Shine, Standardize and Sustain. The goal is a space where problems are obvious and nobody hunts for tools.
 - **How long does a 5S rollout take?** Plan on about 30 days for your first area. Start small, like one bay or one truck, then copy what worked.
@@ -99,5 +111,5 @@
 
 ## Contact
 
-- [Send Jackson a message](https://mudabusters.com/#contact)
+- [Send Jackson a message](https://mudabusters.com/about#contact)
 - [LinkedIn](https://www.linkedin.com/in/jackson-walbridge)
