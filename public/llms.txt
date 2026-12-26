@@ -11,6 +11,7 @@
 - [Free Standard Work Templates and One-Page SOP Examples](https://mudabusters.com/standard-work.html): Download a one-page standard work template for Word, with six finished examples and an AI coach that interviews the person who knows the job. No sign-up.
 - [Free 5 Whys Template with Finished Examples](https://mudabusters.com/problem-solver.html): Download a one-page five whys template for Word, with six finished examples and an AI coach that keeps asking why. Find a cause you can fix. No sign-up.
 - [Free Process Map Template for Excel with Examples](https://mudabusters.com/process-map.html): Download a one-page process map for Excel that adds up work time and waiting time, with six finished examples and an AI coach. Find the longest wait. No sign-up.
+- [Free Kaizen Idea Board Template for Excel and Print](https://mudabusters.com/idea-board.html): Print a kaizen idea board and idea slips, or track ideas in Excel. Six finished examples and an AI coach that helps you say no kindly. No sign-up.
 - [Free Daily Huddle Board Template and Agenda](https://mudabusters.com/daily-huddle.html): Download a huddle board for Excel or print it for the wall. It comes with a ten-minute agenda, a finished example and an AI coach. No sign-up.
 - [The 7 Mudas and How to Do a Gemba Walk: Free Sheet](https://mudabusters.com/waste-walk.html): Learn the 7 wastes in plain English and print a Gemba walk sheet for trades, shops, restaurants, offices or schools. Finished examples and an AI coach. No sign-up.
 - [Free 5S Checklist, Red Tags and Audit Scorecard](https://mudabusters.com/5s-starter-kit.html): Download a 5S kit for your van, shop, office, kitchen or garage. Checklist, weekly scorecard, red tags and an AI coach. Excel or print. No sign-up.
@@ -39,6 +40,11 @@
 
 ## Quick answers
 
+- **What is a kaizen board?** It's a place where a team writes down small ideas, tries a few and shows what happened. It can be paper on a wall or a sheet in Excel.
+- **What does kaizen mean?** Kaizen (KY-zen) is the Japanese word Lean uses for making things better a little at a time, with ideas from the people who do the work.
+- **How is this better than a suggestion box?** Nobody can see inside a box. On a board, everyone sees the idea, the answer and what happened next.
+- **Should I pay people for ideas?** You don't have to. In a survey of 182 workplaces, cash made no clear difference. Other kinds of thanks went with more ideas (Leach et al., 2006).
+- **What if people don't want to sign their name?** Let them leave it blank. If most slips come in blank, ask yourself what happened to the last person who spoke up.
 - **What is a process map?** It's a list of every step in one job, who does it, how long it takes and how long it sits before the next step. It shows you where the time really goes.
 - **How is this different from a flowchart?** A flowchart shows the steps. This one adds the time, and the time is where you'll find the problem.
 - **How is it different from a value stream map?** It's a simple version of one. You get the steps, the work time, the waiting and the total, without any symbols to learn.
